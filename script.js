@@ -27,14 +27,14 @@ function updateClock() {
     document.getElementById('date').textContent = dateString;
 
     // 3. Dynamic Background Logic
-    // Pastel colors: High lightness (85%), Moderate saturation (70%)
+    // Slightly darker colors: Moderate lightness (45-50%), Moderate saturation (50-60%)
     const totalSeconds = (now.getHours() * 3600) + (now.getMinutes() * 60) + now.getSeconds();
     const baseHue = (totalSeconds / 120) % 360; 
     
     const root = document.documentElement;
-    root.style.setProperty('--bg-color-1', `hsl(${baseHue}, 70%, 85%)`);
-    root.style.setProperty('--bg-color-2', `hsl(${(baseHue + 40) % 360}, 60%, 88%)`);
-    root.style.setProperty('--bg-color-3', `hsl(${(baseHue + 80) % 360}, 50%, 82%)`);
+    root.style.setProperty('--bg-color-1', `hsl(${baseHue}, 60%, 50%)`);
+    root.style.setProperty('--bg-color-2', `hsl(${(baseHue + 40) % 360}, 55%, 45%)`);
+    root.style.setProperty('--bg-color-3', `hsl(${(baseHue + 80) % 360}, 50%, 40%)`);
 
     // 4. Update Message
     const messageElement = document.getElementById('message');
