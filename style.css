@@ -34,7 +34,7 @@ body {
     justify-content: center;
     align-items: center;
     /* Soft mesh gradient using CSS variables - Pastel Edition */
-    background: 
+    background:
         radial-gradient(at 0% 0%, var(--bg-color-1) 0%, transparent 50%),
         radial-gradient(at 100% 0%, var(--bg-color-2) 0%, transparent 50%),
         radial-gradient(at 100% 100%, var(--bg-color-3) 0%, transparent 50%),
@@ -46,8 +46,13 @@ body {
 }
 
 @keyframes meshFlow {
-    0% { background-position: 0% 0%; }
-    100% { background-position: 100% 100%; }
+    0% {
+        background-position: 0% 0%;
+    }
+
+    100% {
+        background-position: 100% 100%;
+    }
 }
 
 .background-overlay {
@@ -75,7 +80,7 @@ body {
     border: 1px solid rgba(255, 255, 255, 0.1);
     padding: 4rem 6rem;
     border-radius: 60px;
-    box-shadow: 
+    box-shadow:
         0 10px 30px rgba(0, 0, 0, 0.2),
         0 30px 60px rgba(0, 0, 0, 0.3),
         inset 0 0 20px rgba(255, 255, 255, 0.05);
@@ -92,8 +97,9 @@ body {
     font-variant-numeric: tabular-nums;
     background: linear-gradient(180deg, var(--text-primary) 0%, rgba(240, 244, 248, 0.7) 100%);
     -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
-    filter: drop-shadow(0 0 20px rgba(255,255,255,0.1));
+    filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.1));
     transform: translateZ(50px);
 }
 
